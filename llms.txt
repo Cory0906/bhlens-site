@@ -19,6 +19,12 @@ The catalogue covers Fresnel optics, magnifiers and lens tooling. It does not li
 - [Applications](https://bhlens.com/en/applications.html): display, solar concentration, projection, magnification
 - [Contact](https://bhlens.com/en/contact.html): samples, custom lenses and tooling
 
+## Guides
+
+- [What groove pitch should a Fresnel lens have?](https://bhlens.com/en/fresnel-lens-groove-pitch.html): A starting pitch is 1.5 × √(wavelength × focal length). Calculate it, check whether the grooves will be visible, and compare it with listed BHLENS lenses.
+- [Which side of a Fresnel lens should face the light?](https://bhlens.com/en/fresnel-lens-orientation.html): Usually the grooves face the parallel beam or the longer distance, and the flat side faces the focus. See the exceptions and what happens if you reverse it.
+- [PMMA or polycarbonate for a Fresnel lens?](https://bhlens.com/en/pmma-or-polycarbonate-fresnel-lens.html): PMMA suits most visible-light and outdoor uses up to about 80 °C. Polycarbonate takes more heat and impact. Compare both, plus fitting gaps and cleaning.
+
 ## Chinese
 
 - [BHLENS 波海光学](https://bhlens.com/zh/index.html): 中文首页
