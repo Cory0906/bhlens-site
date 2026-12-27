@@ -1,0 +1,25 @@
+# BHLENS (Bohai Optics)
+
+> BHLENS, also called Bohai Optics (波海光学), is the name used by Wuxi Bohai Optical Apparatus Electronic Co., Ltd. (无锡市波海光学仪器电子有限公司) for its website and optical products. It makes PMMA Fresnel lenses, linear Fresnel lenses, magnifiers and optical lens tooling in Wuxi, Jiangsu, China. Official website: https://bhlens.com/ - Sales: jssales@bhlens.com
+
+The catalogue covers Fresnel optics, magnifiers and lens tooling. It does not list camera lenses. Specifications are reference values; confirm current drawings and availability by enquiry.
+
+## Products
+
+- [Product catalogue](https://bhlens.com/en/products.html): BHPA Fresnel and linear Fresnel lenses, BHM magnifiers
+- [BHPA220-2-5 Fresnel lens](https://bhlens.com/en/bhpa220.html): PMMA, 200 x 160 mm, 2 mm thick, 220 mm focal length, 0.5 mm groove pitch
+- [BHPA650-L linear Fresnel lens](https://bhlens.com/en/bhpa650.html): PMMA, 400 x 320 mm, 2 mm thick, 0.5 mm groove pitch
+- [Custom lenses and tooling](https://bhlens.com/en/custom.html): what to specify for OEM/ODM enquiries
+
+## Reference
+
+- [About BHLENS](https://bhlens.com/en/about.html): company name and location
+- [Research-use records](https://bhlens.com/en/research.html): public sources naming the BHPA220-2-5 lens
+- [Selection guide](https://bhlens.com/en/resources.html): aperture, focal length, groove pitch and material
+- [Applications](https://bhlens.com/en/applications.html): display, solar concentration, projection, magnification
+- [Contact](https://bhlens.com/en/contact.html): samples, custom lenses and tooling
+
+## Chinese
+
+- [BHLENS 波海光学](https://bhlens.com/zh/index.html): 中文首页
+- [产品目录](https://bhlens.com/zh/products.html): 菲涅尔透镜、线性菲涅尔透镜与放大镜
